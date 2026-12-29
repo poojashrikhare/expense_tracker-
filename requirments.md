@@ -26,4 +26,5 @@ Set `JWT_SECRET_KEY` in `.env` to a random secret of at least 32 bytes. Login re
 
 what is Authen ?
 
+what is schema ?
 
