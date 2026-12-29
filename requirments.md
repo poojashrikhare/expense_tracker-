@@ -24,3 +24,6 @@ https://chatgpt.com/share/6b2e3270-d7f0-83ec-8fdb-6acd86effc46 - project structu
 Authentication configuration:
 Set `JWT_SECRET_KEY` in `.env` to a random secret of at least 32 bytes. Login returns a bearer token that expires after 30 minutes.
 
+what is Authen ?
+
+
